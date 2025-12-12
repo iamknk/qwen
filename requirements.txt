@@ -1,0 +1,15 @@
+torch>=2.8
+accelerate>=0.33
+datasets>=2.20
+peft>=0.12
+transformers>=4.43
+trl>=0.8
+huggingface-hub>=0.24
+jsonschema>=4.22
+numpy>=1.26
+pandas>=2.2
+pyyaml>=6.0
+regex>=2.2024.5
+safetensors>=0.4
+scikit-learn>=1.4
+tqdm>=4.66

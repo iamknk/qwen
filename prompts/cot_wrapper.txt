@@ -1,0 +1,1 @@
+Think step-by-step in English to identify: (1) filter groups & options, (2) sorting, (3) min/max price. Explain mappings from the German query to ontology keys. After reasoning, print only the final JSON between <FINAL JSON> and </FINAL JSON>.

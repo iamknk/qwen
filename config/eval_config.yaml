@@ -1,0 +1,42 @@
+seed: 42
+base_model: Qwen/Qwen2.5-3B-Instruct
+lora_path: outputs/checkpoints/qwen25-3b-lora
+
+data:
+  gold_path: data/annotations.jsonl
+  test_split: "0.85:1.0"
+
+prompting:
+  master_path: prompts/prompt_master.md
+  few_shot_path: prompts/few_shot_examples.jsonl
+  cot_wrapper_path: prompts/cot_wrapper_de.txt
+
+runs:
+  - name: zero_t01
+    mode: zero
+    temperature: 0.1
+  - name: zero_t03
+    mode: zero
+    temperature: 0.3
+  - name: few_t01
+    mode: few
+    temperature: 0.1
+  - name: few_t03
+    mode: few
+    temperature: 0.3
+  - name: cot_t01
+    mode: cot
+    temperature: 0.1
+  - name: cot_t03
+    mode: cot
+    temperature: 0.3
+
+inference:
+  max_new_tokens: 160
+  top_p: 0.9
+  repetition_penalty: 1.0
+  do_sample: true
+
+output:
+  predictions_dir: outputs/predictions
+  reports_dir: outputs/reports

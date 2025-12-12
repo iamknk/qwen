@@ -1,0 +1,13 @@
+# Ignore generated outputs and model artifacts
+outputs/
+
+# Python env and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
